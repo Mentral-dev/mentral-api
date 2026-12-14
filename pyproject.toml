@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mentral-api"
+version = "1.4.0"
+description = "Python client for the Mentral ID authorization API"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "Kafnik"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["telegram", "authorization", "fastapi", "telebot"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
